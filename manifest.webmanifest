@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "أرشيف ناظم الغزالي",
+  "short_name": "ناظم الغزالي",
+  "description": "أرشيف رقمي لتسجيلات ناظم الغزالي، مع بيانات وصور وقوائم تشغيل ودعم العمل دون اتصال.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#100b08",
+  "theme_color": "#100b08",
+  "categories": ["music", "entertainment", "lifestyle"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "المكتبة",
+      "short_name": "المكتبة",
+      "description": "فتح مكتبة التسجيلات مباشرة",
+      "url": "./?tab=library",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "قوائم التشغيل",
+      "short_name": "قوائمي",
+      "description": "فتح قوائم التشغيل مباشرة",
+      "url": "./?tab=playlists",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
